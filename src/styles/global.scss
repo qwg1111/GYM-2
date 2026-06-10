@@ -1,0 +1,133 @@
+// ==================== Vant 主题覆盖（亮色主题） ====================
+:root {
+  --van-primary-color: #{$color-accent};
+  --van-primary-color-light: #{$color-accent-light};
+  --van-success-color: #{$color-success};
+  --van-warning-color: #{$color-warning};
+  --van-danger-color: #{$color-danger};
+  --van-text-color: #{$color-text-primary};
+  --van-text-color-2: #{$color-text-secondary};
+  --van-text-color-3: #{$color-text-secondary};
+  --van-background: #{$color-bg-primary};
+  --van-background-2: #{$color-bg-secondary};
+  --van-background-3: #{$color-bg-tertiary};
+  --van-border-color: #{$color-border};
+  --van-active-color: #{$color-bg-tertiary};
+  --van-nav-bar-background: #{$color-bg-secondary};
+  --van-nav-bar-text-color: #{$color-text-primary};
+  --van-nav-bar-icon-color: #{$color-text-primary};
+  --van-nav-bar-title-text-color: #{$color-text-primary};
+  --van-tabbar-background: #{$color-bg-secondary};
+  --van-tabbar-item-active-color: #{$color-accent};
+  --van-tabbar-item-text-color: #{$color-text-secondary};
+  --van-tabbar-item-icon-color: #{$color-text-secondary};
+  --van-cell-background: #{$color-bg-secondary};
+  --van-cell-text-color: #{$color-text-primary};
+  --van-cell-value-color: #{$color-text-secondary};
+  --van-cell-label-color: #{$color-text-secondary};
+  --van-cell-group-background: #{$color-bg-secondary};
+  --van-cell-border-color: #{$color-border};
+  --van-field-input-text-color: #{$color-text-primary};
+  --van-field-placeholder-text-color: #{$color-text-secondary};
+  --van-field-label-color: #{$color-text-primary};
+  --van-calendar-background: #{$color-bg-secondary};
+  --van-calendar-day-text-color: #{$color-text-primary};
+  --van-button-primary-background: #{$color-accent};
+  --van-button-primary-border-color: #{$color-accent};
+  --van-popup-background: #{$color-bg-secondary};
+  --van-dialog-background: #{$color-bg-secondary};
+  --van-dialog-text-color: #{$color-text-primary};
+  --van-dialog-has-title-message-text-color: #{$color-text-secondary};
+  --van-action-sheet-item-background: #{$color-bg-secondary};
+  --van-action-sheet-item-text-color: #{$color-text-primary};
+  --van-action-sheet-cancel-button-color: #{$color-text-secondary};
+  --van-toast-background: rgba(0, 0, 0, 0.7);
+  --van-toast-text-color: #ffffff;
+  --van-switch-on-background: #{$color-accent};
+  --van-stepper-background: #{$color-bg-tertiary};
+  --van-stepper-input-text-color: #{$color-text-primary};
+  --van-stepper-button-disabled-color: #{$color-text-secondary};
+  --van-divider-border-color: #{$color-border};
+  --van-empty-description-color: #{$color-text-secondary};
+  --van-tag-default-color: #{$color-bg-tertiary};
+  --van-grid-item-text-color: #{$color-text-primary};
+  --van-radio-checked-icon-color: #{$color-accent};
+  --van-checkbox-checked-icon-color: #{$color-accent};
+  --van-search-background: #{$color-bg-tertiary};
+  --van-picker-background: #{$color-bg-secondary};
+  --van-picker-toolbar-background: #{$color-bg-secondary};
+  --van-picker-title-text-color: #{$color-text-primary};
+  --van-picker-option-text-color: #{$color-text-primary};
+}
+
+// ==================== 全局重置 ====================
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  background: $color-bg-primary;
+}
+
+body {
+  font-family: $font-family;
+  font-size: $font-size-base;
+  background: $color-bg-primary;
+  color: $color-text-primary;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+#app {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+// ==================== 滚动条样式 ====================
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7c7cc;
+  border-radius: 2px;
+}
+
+// ==================== 页面过渡动画 ====================
+.page-slide-enter-active,
+.page-slide-leave-active {
+  transition: all 0.3s ease;
+}
+
+.page-slide-enter-from {
+  transform: translateX(100%);
+  opacity: 0;
+}
+
+.page-slide-leave-to {
+  transform: translateX(-30%);
+  opacity: 0;
+}
+
+// 淡入淡出动画
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.2s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}

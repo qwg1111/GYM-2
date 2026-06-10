@@ -1,0 +1,44 @@
+// 引入变量（供本文件内的 mixin 使用）
+@use './variables' as *;
+
+// Flex 居中
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Flex 横向排列居中
+@mixin flex-row-center {
+  display: flex;
+  align-items: center;
+}
+
+// 卡片样式
+@mixin card {
+  background: $color-bg-secondary;
+  border-radius: $radius-md;
+  padding: $spacing-md;
+  margin-bottom: $spacing-sm;
+}
+
+// 安全区域底部适配
+@mixin safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+// 文本溢出省略
+@mixin text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 多行文本溢出省略
+@mixin text-ellipsis-lines($lines: 2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: $lines;
+  -webkit-box-orient: vertical;
+}

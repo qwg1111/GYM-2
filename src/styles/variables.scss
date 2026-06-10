@@ -1,0 +1,52 @@
+// ==================== 颜色变量（白色基调主题） ====================
+// 主背景色 - 白色
+$color-bg-primary: #f5f7fa;
+// 卡片/二级背景色
+$color-bg-secondary: #ffffff;
+// 浮层/三级背景色
+$color-bg-tertiary: #f0f2f5;
+// 强调色 - 蓝色
+$color-accent: #4a7cf7;
+// 强调色-亮色（悬停/激活态）
+$color-accent-light: #6b95ff;
+// 成功色 - 绿色
+$color-success: #34c759;
+// 警告色
+$color-warning: #ff9500;
+// 危险色 - 红色
+$color-danger: #ff3b30;
+// 主文本色 - 深色文字在白底上
+$color-text-primary: #1d1d1f;
+// 次要文本色
+$color-text-secondary: #86868b;
+// 边框色
+$color-border: #e5e5ea;
+// 遮罩色
+$color-overlay: rgba(0, 0, 0, 0.4);
+
+// ==================== 字体 ====================
+$font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei',
+  sans-serif;
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 20px;
+$font-size-xxl: 24px;
+
+// ==================== 间距 ====================
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// ==================== 圆角 ====================
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 16px;
+$radius-round: 50%;
+
+// ==================== 阴影 ====================
+$shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.06);
+$shadow-md: 0 2px 12px rgba(0, 0, 0, 0.08);
