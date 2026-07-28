@@ -1,0 +1,302 @@
+{
+  "exportTime": "2026-07-28T04:52:09.956Z",
+  "coach": {
+    "name": "覃文广",
+    "bio": "覃文广拥有 3 年以上健身执教经验，累计授课 1500 余节，持有四项权威健身专业认证：CBBA 高级专业健身教练、亚洲体适能调整与运动损伤防护认证、高级私人教练资格认证、健训练功能性课程认证。\n主攻减脂塑形、增肌增重、运动拉伸与体态调整，兼具扎实理论功底与丰富实操经验。善于根据学员个人身体条件定制科学化训练方案，在保障训练成效的同时重视运动防护，帮助学员科学训练，远离运动损伤。",
+    "resume_image": "./show-data/images/coach/1785171091313.png"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "增肌",
+      "icon": "muscle",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "name": "减脂塑形",
+      "icon": "slim",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "name": "体态调整",
+      "icon": "posture",
+      "sort_order": 3
+    }
+  ],
+  "cases": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "增肌案例01",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176533_5122.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "增肌案例02",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176537_3006.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "增肌案例03",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176538_639.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 4,
+      "category_id": 2,
+      "name": "减脂塑形案例01",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176540_362.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 5,
+      "category_id": 2,
+      "name": "减脂塑形案例02",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176542_786.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 6,
+      "category_id": 2,
+      "name": "减脂塑形案例03",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176543_4681.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 7,
+      "category_id": 2,
+      "name": "减脂塑形案例04",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176545_1636.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 8,
+      "category_id": 2,
+      "name": "减脂塑形案例05",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176546_3658.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 9,
+      "category_id": 2,
+      "name": "减脂塑形案例06",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176547_5252.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 10,
+      "category_id": 2,
+      "name": "减脂塑形案例07",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176548_8692.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 11,
+      "category_id": 2,
+      "name": "减脂塑形案例08",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176549_2980.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 12,
+      "category_id": 2,
+      "name": "减脂塑形案例09",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176551_3419.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 13,
+      "category_id": 2,
+      "name": "减脂塑形案例10",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176552_5009.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 14,
+      "category_id": 2,
+      "name": "减脂塑形案例11",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176554_7450.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 15,
+      "category_id": 2,
+      "name": "减脂塑形案例12",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176555_2018.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 16,
+      "category_id": 3,
+      "name": "体态调整案例01",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176557_3905.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    },
+    {
+      "id": 17,
+      "category_id": 3,
+      "name": "体态调整案例02",
+      "gender": null,
+      "age": null,
+      "height": null,
+      "weight": null,
+      "before_images": [
+        "./show-data/images/cases/2026-07-27/1785170176558_2848.jpg"
+      ],
+      "after_images": [],
+      "notes": null,
+      "created_at": "2026-07-27 16:36:16",
+      "updated_at": "2026-07-27 16:36:16"
+    }
+  ]
+}
